@@ -1,0 +1,41 @@
+﻿Text,Category
+power outage in my area,power_outage
+transformer failure causing outage,power_outage
+no electricity ,power_outage
+blackout affecting multiple homes,power_outage
+my electricity bill is too high,billing_issue
+overcharged on my last electricity bill,billing_issue
+discrepancy in billing amount,billing_issue
+incorrect billing statement received,billing_issue
+smart meter not recording usage,meter_issue
+meter reading seems wrong,meter_issue
+electricity meter faulty,meter_issue
+meter installation error observed,meter_issue
+broken street light not functioning,technical_support
+dangling electrical wires on utility pole,technical_support
+damaged power pole near my house,technical_support
+street light flickering or broken,technical_support
+cannot login to my TNB account,customer_support
+general enquiry about TNB services,customer_support
+file a complaint,customer_support
+need help updating my account information,customer_support
+My home area had two blackouts within a week,power_outage
+Why is my name on the electricity bill shown as xxxx?,billing_issue
+I have emailed a complaint to TNB regarding the meter readings that have increased suddenly but until now there has been no response from you,meter_issue
+I would like to inform you that the cable wire pole installed on the roof of my house has broken,technical_support
+How do I file a complaint?,customer_support
+Electric wire was hit by coconut tree and my area has no electricity,power_outage
+My electrcity bill this month had tripled,billing_issue
+There is birds that makes nest at the meter box and makes it harder for TNB to make an electric bill check every month,meter_issue
+We have a problem with broken electrical wire,technical_support
+I would like to file a complaint where the tnb contractor who is doing the work to pull the electric cables in Kg Padang Hulu Langat Selangor on 6 oct 2025 at 5 pm near the forest department quarters has damaged the unifi cable to my house,customer_support
+Dengkil arcade park has no electricity,power_outage
+I just got overcharged previous month,billing_issue
+Meter showing wrong consumption past few months,meter_issue
+Street lights infront of my house are broken,technical_support
+How can a school field apply for power point socket?,customer_support
+"Power outages in Bukit Canggang area, expecting eletricity supply can be restored",power_outage
+I'm also experiencing the problem of mismatched reading bill and a sudden increase for no reason,billing_issue
+Average usage is not the same as the meter,meter_issue
+Dangling wires in my area,technical_support
+I want to file a complaint on why the myTNB app always has error?,customer_support
